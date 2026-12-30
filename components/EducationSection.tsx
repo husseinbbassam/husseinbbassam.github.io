@@ -11,7 +11,7 @@ const EducationSection: React.FC = () => {
             <div>
                  <h2 className="text-3xl font-bold mb-6 text-black dark:text-zinc-100 transition-colors duration-300">Lifelong Learner</h2>
                  <p className="text-zinc-800 dark:text-zinc-400 mb-8 max-w-md transition-colors duration-300">
-                    Bridging the gap between software engineering and intelligence. Currently pursuing advanced studies in Data Science to build smarter backends.
+                    Combining software engineering with Data Science to build smarter backends, and learning Slovenian along the way.
                  </p>
                  <div className="flex flex-wrap gap-4">
                     <div className="p-4 glass rounded-2xl flex flex-col items-center min-w-[100px] text-black dark:text-zinc-100 transition-colors duration-300">
@@ -23,7 +23,7 @@ const EducationSection: React.FC = () => {
                         <span className="text-xs text-zinc-600 uppercase">English</span>
                     </div>
                     <div className="p-4 glass rounded-2xl flex flex-col items-center min-w-[100px] text-black dark:text-zinc-100 transition-colors duration-300">
-                        <span className="text-2xl font-bold">A1+</span>
+                        <span className="text-2xl font-bold">A1/A2</span>
                         <span className="text-xs text-zinc-600 uppercase">Slovenian</span>
                     </div>
                  </div>

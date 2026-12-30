@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
-          Open to roles in Slovenia & B2B in EU
+          Available for B2B contracting & consulting · Slovenia / Remote
         </div>
         
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tighter mb-8 leading-[0.95] transition-colors duration-300">
@@ -21,8 +21,12 @@ const Hero: React.FC = () => {
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-900 via-zinc-700 to-zinc-500 dark:from-zinc-100 dark:via-zinc-400 dark:to-zinc-600 uppercase transition-all duration-300">BASSAM</span>
         </h1>
         
+        <p className="text-sm md:text-base font-mono text-zinc-700 dark:text-zinc-300 mb-6 transition-colors duration-300">
+          Solution Architect & Senior Backend Engineer (.NET)
+        </p>
+
         <p className="text-lg md:text-xl text-zinc-800 dark:text-zinc-400 max-w-3xl mx-auto mb-12 leading-relaxed font-light transition-colors duration-300">
-          Architecting resilient <span className="text-black dark:text-zinc-100 font-medium transition-colors duration-300">high-throughput backends</span> with .NET Core. Bridging complex business logic with <span className="text-emerald-600 dark:text-emerald-400/80 font-mono italic transition-colors duration-300">scalable infrastructure</span> and data-driven insights.
+          I design and build <span className="text-black dark:text-zinc-100 font-medium transition-colors duration-300">distributed .NET systems</span> with Clean Architecture and event-driven messaging. 6+ years delivering <span className="text-emerald-600 dark:text-emerald-400/80 font-mono italic transition-colors duration-300">resilient, observable services</span> and mentoring the engineers behind them.
         </p>
         
         <div className="flex flex-wrap items-center justify-center gap-5">
