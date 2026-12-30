@@ -1,6 +1,6 @@
-# Hussein Bassam - Senior Backend Architect Portfolio
+# Hussein Bassam - Portfolio
 
-Welcome to my professional portfolio repository. This project showcases my experience, skills, and background as a Senior Backend Architect specializing in .NET, Cloud Architecture, and Enterprise solutions.
+Welcome to my professional portfolio repository. This project showcases my experience, skills, and background as a Solution Architect and Senior Backend Engineer specializing in .NET distributed systems, Clean Architecture, and event-driven integrations.
 
 ## 🚀 Live Demo
 
@@ -10,7 +10,7 @@ Visit the live portfolio here: [https://husseinbbassam.github.io](https://hussei
 
 This portfolio is built with modern web technologies:
 
-*   **Framework:** [React](https://reactjs.org/) (v18+)
+*   **Framework:** [React](https://reactjs.org/) (v19)
 *   **Build Tool:** [Vite](https://vitejs.dev/)
 *   **Language:** [TypeScript](https://www.typescriptlang.org/)
 *   **Styling:** [Tailwind CSS](https://tailwindcss.com/)

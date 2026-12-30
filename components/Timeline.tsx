@@ -10,7 +10,7 @@ const Timeline: React.FC = () => {
     <section id="experience" className="py-20 px-6 max-w-4xl mx-auto">
       <div className="mb-16">
         <h2 className="text-3xl font-bold mb-2 text-black dark:text-zinc-100 transition-colors duration-300">Professional Journey</h2>
-        <p className="text-zinc-700 dark:text-zinc-500">Over 5 years of engineering high-availability systems.</p>
+        <p className="text-zinc-700 dark:text-zinc-500">6+ years building and leading .NET backend systems.</p>
       </div>
 
       <div className="space-y-12">
