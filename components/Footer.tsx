@@ -22,23 +22,13 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="flex flex-wrap justify-center gap-10 mb-16">
-            <a href="mailto:removed@example.invalid" className="flex items-center gap-4 group">
+            <a href="https://linkedin.com/in/husseinbbassam/" target="_blank" rel="noopener" className="flex items-center gap-4 group">
                 <div className="p-4 glass rounded-2xl group-hover:bg-zinc-900 group-hover:text-zinc-100 dark:group-hover:bg-zinc-100 dark:group-hover:text-zinc-900 transition-all duration-300">
-                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM6 4a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
                 </div>
                 <div className="text-left">
-                    <p className="text-[10px] text-zinc-500 font-bold uppercase tracking-[0.2em] mb-1">Direct Email</p>
-                    <p className="text-base font-bold text-zinc-800 dark:text-zinc-300 transition-colors duration-300">removed@example.invalid</p>
-                </div>
-            </a>
-            
-            <a href="tel:(removed)" className="flex items-center gap-4 group">
-                <div className="p-4 glass rounded-2xl group-hover:bg-zinc-900 group-hover:text-zinc-100 dark:group-hover:bg-zinc-100 dark:group-hover:text-zinc-900 transition-all duration-300">
-                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                </div>
-                <div className="text-left">
-                    <p className="text-[10px] text-zinc-500 font-bold uppercase tracking-[0.2em] mb-1">WhatsApp / Call</p>
-                    <p className="text-base font-bold text-zinc-800 dark:text-zinc-300 transition-colors duration-300">(removed)</p>
+                    <p className="text-[10px] text-zinc-500 font-bold uppercase tracking-[0.2em] mb-1">Get in touch</p>
+                    <p className="text-base font-bold text-zinc-800 dark:text-zinc-300 transition-colors duration-300">Message me on LinkedIn</p>
                 </div>
             </a>
         </div>
